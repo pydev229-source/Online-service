@@ -1,0 +1,6 @@
+*.mjs
+*.json
+*.txt
+template.html
+.env
+.DS_Store
