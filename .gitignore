@@ -8,3 +8,9 @@ processed-tx.json
 klien-orders.json
 siap-kirim-*.txt
 clients/
+.vercel
+
+# jangan commit sampah deploy lokal
+.vercel/
+log-deploy.jsonl
+*.bak

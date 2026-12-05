@@ -1,0 +1,12 @@
+# Jangan pernah upload sumber, data klien, atau skrip ke hosting publik.
+# Hanya folder <slug>/index.html + index.html yang boleh tayang.
+clients/
+.git/
+.vercel/
+*.mjs
+*.json
+*.txt
+*.md
+template.html
+sample-client.json
+.env
