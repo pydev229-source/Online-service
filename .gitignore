@@ -1,16 +1,22 @@
+# Yang boleh ada di repo publik HANYA halaman HTML klien + index.html.
 *.mjs
 *.json
 *.txt
-template.html
+*.log
+*.bat
+*.ps1
+*.bak
+*.bak-tmp
 .env
 .DS_Store
+template.html
+clients/
+masuk/
+.vercel/
+log-deploy.jsonl
+pembayaran.json
 processed-tx.json
 klien-orders.json
 siap-kirim-*.txt
-clients/
-.vercel
-
-# jangan commit sampah deploy lokal
-.vercel/
-log-deploy.jsonl
-*.bak
+serah-terima-*.txt
+pantau-masuk.log

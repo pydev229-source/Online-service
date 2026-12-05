@@ -1,12 +1,20 @@
-# Jangan pernah upload sumber, data klien, atau skrip ke hosting publik.
-# Hanya folder <slug>/index.html + index.html yang boleh tayang.
+# Jangan pernah upload sumber, data klien, log, atau skrip ke hosting publik.
+# Hanya index.html dan folder <slug>/index.html yang boleh tayang.
 clients/
+masuk/
 .git/
 .vercel/
 *.mjs
 *.json
 *.txt
+*.log
+*.bat
+*.ps1
+*.bak
+*.bak-tmp
 *.md
+.env
 template.html
 sample-client.json
-.env
+log-deploy.jsonl
+pantau-masuk.log
