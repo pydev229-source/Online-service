@@ -4,3 +4,7 @@
 template.html
 .env
 .DS_Store
+processed-tx.json
+klien-orders.json
+siap-kirim-*.txt
+clients/
